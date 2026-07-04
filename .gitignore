@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Данные (большие файлы)
+data/
+*.zip
+*.tar.gz
+*.7z
+
+# Результаты обучения (большие модели)
+results/
+*.pth
+*.pt
+*.h5
+*.pb
+*.onnx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Логи
+*.log
+*.cache
+
+# Системные файлы
+Thumbs.db
+.DS_Store

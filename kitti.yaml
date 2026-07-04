@@ -1,0 +1,6 @@
+path: ./data
+train: training/image_2/
+val: training/image_2/
+
+nc: 8
+names: ['Car', 'Van', 'Truck', 'Pedestrian', 'Person_sitting', 'Cyclist', 'Tram', 'Misc']
